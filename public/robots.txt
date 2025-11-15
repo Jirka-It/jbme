@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://blancomercadoelectronico.com/sitemap.xml
+
