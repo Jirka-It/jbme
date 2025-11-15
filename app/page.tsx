@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'es_CO',
-    url: 'https://blancomercadoelectronico.com',
+    url: 'https://www.bmeco.shop',
     siteName: 'Blanco Mercado Electrónico',
     title: 'Blanco Mercado Electrónico - Soluciones en Electrónica y Telecomunicaciones',
     description: 'Empresa líder con 25 años de experiencia en electrónica y telecomunicaciones. Ofrecemos suministro de equipos, instalación de redes, asesoría técnica y soporte especializado en Florencia, Caquetá y toda la región sur de Colombia.',
     images: [
       {
-        url: 'https://blancomercadoelectronico.com/hemo.webp',
+        url: 'https://www.bmeco.shop/hemo.webp',
         width: 1200,
         height: 630,
         alt: 'Blanco Mercado Electrónico - Soluciones en Electrónica y Telecomunicaciones',
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Blanco Mercado Electrónico - Soluciones en Electrónica y Telecomunicaciones',
     description: 'Empresa líder con 25 años de experiencia en electrónica y telecomunicaciones. Suministro, instalación, asesoría y soporte técnico.',
-    images: ['https://blancomercadoelectronico.com/hemo.webp'],
+    images: ['https://www.bmeco.shop/hemo.webp'],
   },
   alternates: {
     canonical: '/',
@@ -42,8 +42,8 @@ export default function Home() {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'Blanco Mercado Electrónico',
-    url: 'https://blancomercadoelectronico.com',
-    logo: 'https://blancomercadoelectronico.com/logo.png',
+    url: 'https://www.bmeco.shop',
+    logo: 'https://www.bmeco.shop/logo.png',
     description: 'Empresa dedicada a la entrega de soluciones integrales e innovadoras en el área de electrónica y telecomunicaciones con 25 años de experiencia.',
     address: {
       '@type': 'PostalAddress',
@@ -72,9 +72,9 @@ export default function Home() {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
     name: 'Blanco Mercado Electrónico',
-    image: 'https://blancomercadoelectronico.com/hemo.webp',
-    '@id': 'https://blancomercadoelectronico.com',
-    url: 'https://blancomercadoelectronico.com',
+    image: 'https://www.bmeco.shop/hemo.webp',
+    '@id': 'https://www.bmeco.shop',
+    url: 'https://www.bmeco.shop',
     telephone: '+57-320-801-8487',
     email: 'carloswilliamgomez@gmail.com',
     priceRange: '$$',
@@ -121,7 +121,7 @@ export default function Home() {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: 'Blanco Mercado Electrónico',
-    url: 'https://blancomercadoelectronico.com',
+    url: 'https://www.bmeco.shop',
     description: 'Empresa dedicada a soluciones integrales en electrónica y telecomunicaciones con 25 años de experiencia.',
     inLanguage: 'es-CO',
     publisher: {
@@ -143,7 +143,7 @@ export default function Home() {
       '@type': 'SearchAction',
       target: {
         '@type': 'EntryPoint',
-        urlTemplate: 'https://blancomercadoelectronico.com/catalogo?q={search_term_string}',
+        urlTemplate: 'https://www.bmeco.shop/catalogo?q={search_term_string}',
       },
       'query-input': 'required name=search_term_string',
     },

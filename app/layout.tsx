@@ -21,14 +21,19 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL('https://blancomercadoelectronico.com'),
+  metadataBase: new URL('https://www.bmeco.shop'),
   alternates: {
     canonical: '/',
+  },
+  icons: {
+    icon: '/favicon.ico',
+    shortcut: '/favicon.ico',
+    apple: '/favicon.ico',
   },
   openGraph: {
     type: 'website',
     locale: 'es_CO',
-    url: 'https://blancomercadoelectronico.com',
+    url: 'https://www.bmeco.shop',
     title: 'Blanco Mercado Electrónico - Soluciones Integrales en Electrónica y Telecomunicaciones',
     description: 'Empresa dedicada a la entrega de soluciones integrales e innovadoras en el área de electrónica y telecomunicaciones.',
     siteName: 'Blanco Mercado Electrónico',
@@ -62,6 +67,7 @@ export default function RootLayout({
   return (
     <html lang="es">
       <head>
+        <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />

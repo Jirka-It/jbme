@@ -30,12 +30,12 @@ export default function TerminosCondiciones() {
     '@type': 'WebPage',
     name: 'Términos y Condiciones - Blanco Mercado Electrónico',
     description: 'Términos y condiciones de servicio de Blanco Mercado Electrónico. Conoce nuestros términos de uso, políticas y condiciones para nuestros servicios de electrónica y telecomunicaciones.',
-    url: 'https://blancomercadoelectronico.com/terminos-condiciones',
+    url: 'https://www.bmeco.shop/terminos-condiciones',
     inLanguage: 'es-CO',
     about: {
       '@type': 'Organization',
       name: 'Blanco Mercado Electrónico',
-      url: 'https://blancomercadoelectronico.com',
+      url: 'https://www.bmeco.shop',
     },
   }
 

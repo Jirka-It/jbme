@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 import { Menu, X, ChevronDown } from 'lucide-react'
 
 export default function Navbar() {
@@ -32,13 +33,16 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
-          <Link href="/" className="flex items-center space-x-3 group">
-            <div className="w-12 h-12 bg-black border-2 border-black flex items-center justify-center group-hover:bg-brand-blue group-hover:border-brand-blue transition-all duration-300 relative">
-              <span className="text-white font-black text-2xl relative z-10">B</span>
-            </div>
-            <div className="hidden sm:block">
-              <span className="text-black font-bold text-xl group-hover:text-brand-blue transition-colors block leading-tight">Blanco</span>
-              <span className="text-black/60 text-xs font-medium uppercase tracking-wider group-hover:text-brand-blue transition-colors leading-tight overflow-safe">Mercado Electrónico</span>
+          <Link href="/" className="flex items-center group">
+            <div className="relative h-12 sm:h-14 md:h-16 w-auto transition-all duration-300 group-hover:opacity-90">
+              <Image
+                src="/bme.webp"
+                alt="Blanco Mercado Electrónico"
+                width={200}
+                height={64}
+                className="h-full w-auto object-contain"
+                priority
+              />
             </div>
           </Link>
 
