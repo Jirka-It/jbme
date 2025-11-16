@@ -4,27 +4,27 @@ import Image from 'next/image'
 import { ArrowRight, Zap, Shield, Users, TrendingUp, CheckCircle } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Blanco Mercado Electrónico - Soluciones en Electrónica y Telecomunicaciones',
+  title: 'Blanco Mercado Electrónico - Electrónica y Telecomunicaciones',
   description: 'Blanco Mercado Electrónico: 25 años de experiencia en soluciones integrales de electrónica y telecomunicaciones. Suministro de equipos, instalación, asesoría técnica y soporte. Ubicados en Florencia, Caquetá. Calidad y servicio garantizados.',
   openGraph: {
     type: 'website',
     locale: 'es_CO',
     url: 'https://www.bmeco.shop',
     siteName: 'Blanco Mercado Electrónico',
-    title: 'Blanco Mercado Electrónico - Soluciones en Electrónica y Telecomunicaciones',
+    title: 'Blanco Mercado Electrónico - Electrónica y Telecomunicaciones',
     description: 'Empresa líder con 25 años de experiencia en electrónica y telecomunicaciones. Ofrecemos suministro de equipos, instalación de redes, asesoría técnica y soporte especializado en Florencia, Caquetá y toda la región sur de Colombia.',
     images: [
       {
         url: 'https://www.bmeco.shop/hemo.webp',
         width: 1200,
         height: 630,
-        alt: 'Blanco Mercado Electrónico - Soluciones en Electrónica y Telecomunicaciones',
+        alt: 'Blanco Mercado Electrónico - Electrónica y Telecomunicaciones',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Blanco Mercado Electrónico - Soluciones en Electrónica y Telecomunicaciones',
+    title: 'Blanco Mercado Electrónico - Electrónica y Telecomunicaciones',
     description: 'Empresa líder con 25 años de experiencia en electrónica y telecomunicaciones. Suministro, instalación, asesoría y soporte técnico.',
     images: ['https://www.bmeco.shop/hemo.webp'],
   },
